@@ -1,0 +1,81 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#022c22"/>
+      <stop offset="0.45" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="240" x2="0" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#6ee7b7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6ee7b7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="420" rx="0" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#glow)"/>
+
+  <!-- subtle dotted grid -->
+  <g fill="#ffffff" opacity="0.05">
+    <circle cx="60" cy="60" r="2"/><circle cx="140" cy="60" r="2"/><circle cx="220" cy="60" r="2"/>
+    <circle cx="60" cy="140" r="2"/><circle cx="140" cy="140" r="2"/><circle cx="220" cy="140" r="2"/>
+    <circle cx="1220" cy="80" r="2"/><circle cx="1140" cy="80" r="2"/><circle cx="1060" cy="80" r="2"/>
+    <circle cx="1220" cy="160" r="2"/><circle cx="1140" cy="160" r="2"/><circle cx="1060" cy="160" r="2"/>
+  </g>
+
+  <!-- growth chart motif -->
+  <path d="M0 360 L120 340 L240 350 L360 300 L480 320 L600 250 L720 268 L840 200 L960 214 L1080 150 L1200 168 L1280 120 L1280 420 L0 420 Z" fill="url(#area)"/>
+  <path d="M0 360 L120 340 L240 350 L360 300 L480 320 L600 250 L720 268 L840 200 L960 214 L1080 150 L1200 168 L1280 120" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <circle cx="1080" cy="150" r="6" fill="#a7f3d0"/>
+  <circle cx="840" cy="200" r="5" fill="#6ee7b7"/>
+
+  <!-- logo mark -->
+  <g transform="translate(96,86)">
+    <rect width="76" height="76" rx="20" fill="url(#badge)"/>
+    <rect width="76" height="76" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5"/>
+    <text x="38" y="52" text-anchor="middle" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="-1">FF</text>
+  </g>
+
+  <text x="192" y="122" font-size="22" font-weight="600" fill="#a7f3d0" letter-spacing="6">PERSONAL FINANCE OS</text>
+
+  <!-- wordmark -->
+  <text x="94" y="235" font-size="98" font-weight="800" fill="#ffffff" letter-spacing="-3">FinFreedom</text>
+
+  <!-- tagline -->
+  <text x="98" y="286" font-size="27" font-weight="500" fill="#d1fae5">Track. Budget. Plan your FIRE. Let your AI agent read the whole picture.</text>
+  <text x="98" y="320" font-size="19" font-weight="400" fill="#6ee7b7">Indonesia-native (IDR · Zakat · PPh 21 · BPJS) — with a first-class MCP server for Claude &amp; Cursor.</text>
+
+  <!-- pills -->
+  <g font-size="16" font-weight="600">
+    <g transform="translate(98,352)">
+      <rect width="118" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+      <text x="59" y="24" text-anchor="middle" fill="#ecfdf5">Next.js 15</text>
+    </g>
+    <g transform="translate(228,352)">
+      <rect width="132" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+      <text x="66" y="24" text-anchor="middle" fill="#ecfdf5">Prisma + SQLite</text>
+    </g>
+    <g transform="translate(372,352)">
+      <rect width="112" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+      <text x="56" y="24" text-anchor="middle" fill="#ecfdf5">MCP-first</text>
+    </g>
+    <g transform="translate(496,352)">
+      <rect width="128" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+      <text x="64" y="24" text-anchor="middle" fill="#ecfdf5">FIRE Engine</text>
+    </g>
+    <g transform="translate(636,352)">
+      <rect width="150" height="36" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#6ee7b7" stroke-opacity="0.4"/>
+      <text x="75" y="24" text-anchor="middle" fill="#ecfdf5">Monte Carlo x1000</text>
+    </g>
+  </g>
+
+  <!-- rupiah watermark -->
+  <text x="1180" y="330" text-anchor="end" font-size="200" font-weight="800" fill="#ffffff" opacity="0.06">Rp</text>
+</svg>

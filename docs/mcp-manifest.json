@@ -1,0 +1,51 @@
+{
+  "name": "finfreedom",
+  "version": "1.0.0",
+  "description": "FinFreedom MCP Server — Personal finance for Indonesia",
+  "transport": ["stdio", "streamable-http"],
+  "auth": {
+    "type": "oauth2.1",
+    "scopes": ["finance:read", "finance:write", "finance:admin"]
+  },
+  "tools": [
+    { "name": "list_accounts", "scope": "finance:read", "description": "List all financial accounts" },
+    { "name": "get_account_balance", "scope": "finance:read", "description": "Get balance for a specific account" },
+    { "name": "list_transactions", "scope": "finance:read", "description": "List transactions with filters" },
+    { "name": "create_transaction", "scope": "finance:write", "description": "Create a new transaction" },
+    { "name": "update_transaction", "scope": "finance:write", "description": "Update an existing transaction" },
+    { "name": "bulk_import_transactions", "scope": "finance:write", "description": "Bulk import transactions" },
+    { "name": "list_categories", "scope": "finance:read", "description": "List category tree" },
+    { "name": "create_category", "scope": "finance:write", "description": "Create custom category" },
+    { "name": "get_budget_status", "scope": "finance:read", "description": "Budget vs actual per category" },
+    { "name": "update_budget_allocation", "scope": "finance:write", "description": "Assign budget to category" },
+    { "name": "list_goals", "scope": "finance:read", "description": "List all goals with progress" },
+    { "name": "create_goal", "scope": "finance:write", "description": "Create a new goal" },
+    { "name": "update_goal_contribution", "scope": "finance:write", "description": "Allocate funds to goal" },
+    { "name": "get_net_worth", "scope": "finance:read", "description": "Current net worth snapshot" },
+    { "name": "get_cashflow_summary", "scope": "finance:read", "description": "Income/expense/savings rate" },
+    { "name": "get_fire_projection", "scope": "finance:read", "description": "FIRE timeline and success rate" },
+    { "name": "run_what_if_scenario", "scope": "finance:read", "description": "Simulate parameter changes" },
+    { "name": "generate_report", "scope": "finance:read", "description": "Generate financial report" },
+    { "name": "list_bills", "scope": "finance:read", "description": "List upcoming bills" },
+    { "name": "create_bill", "scope": "finance:write", "description": "Create bill reminder" },
+    { "name": "get_spending_insights", "scope": "finance:read", "description": "Spending trends and anomalies" },
+    { "name": "reconcile_account", "scope": "finance:write", "description": "Reconcile account balance" }
+  ],
+  "resources": [
+    { "uri": "finance://summary/monthly", "name": "Monthly Summary", "mimeType": "application/json" },
+    { "uri": "finance://net-worth/latest", "name": "Net Worth", "mimeType": "application/json" },
+    { "uri": "finance://budget/{month}", "name": "Budget Status", "mimeType": "application/json" },
+    { "uri": "finance://goals/active", "name": "Active Goals", "mimeType": "application/json" },
+    { "uri": "finance://fire/plan", "name": "FIRE Plan", "mimeType": "application/json" },
+    { "uri": "finance://categories/tree", "name": "Categories", "mimeType": "application/json" },
+    { "uri": "finance://accounts/list", "name": "Accounts", "mimeType": "application/json" }
+  ],
+  "prompts": [
+    { "name": "monthly-review", "description": "Guided monthly financial review" },
+    { "name": "fire-checkup", "description": "Assess FIRE progress" },
+    { "name": "debt-strategy", "description": "Debt payoff strategy analysis" },
+    { "name": "budget-rebalance", "description": "Suggest budget reallocation" },
+    { "name": "tax-prep-id", "description": "Indonesia tax summary preparation" },
+    { "name": "spending-audit", "description": "Deep dive unusual spending" }
+  ]
+}

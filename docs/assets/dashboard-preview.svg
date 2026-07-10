@@ -1,0 +1,179 @@
+<svg width="1240" height="812" viewBox="0 0 1240 812" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- window frame -->
+  <rect x="0.5" y="0.5" width="1239" height="811" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="1" y="1" width="1238" height="44" rx="14" fill="#f1f5f9"/>
+  <rect x="1" y="30" width="1238" height="15" fill="#f1f5f9"/>
+  <circle cx="26" cy="23" r="6" fill="#f87171"/>
+  <circle cx="46" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="66" cy="23" r="6" fill="#34d399"/>
+  <rect x="360" y="12" width="520" height="22" rx="11" fill="#e2e8f0"/>
+  <text x="620" y="27" text-anchor="middle" font-size="12" fill="#64748b">🔒  localhost:3000/dashboard</text>
+
+  <!-- ============ SIDEBAR ============ -->
+  <rect x="1" y="45" width="238" height="766" fill="#ffffff"/>
+  <line x1="239" y1="45" x2="239" y2="811" stroke="#e2e8f0"/>
+
+  <!-- logo -->
+  <g transform="translate(24,66)">
+    <rect width="34" height="34" rx="9" fill="url(#emerald)"/>
+    <text x="17" y="23" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">FF</text>
+    <text x="46" y="16" font-size="14" font-weight="700" fill="#0f172a">FinFreedom</text>
+    <text x="46" y="30" font-size="8" font-weight="600" fill="#94a3b8" letter-spacing="1.5">FINANCIAL FREEDOM</text>
+  </g>
+  <line x1="20" y1="118" x2="220" y2="118" stroke="#f1f5f9"/>
+
+  <!-- nav groups -->
+  <g font-size="13" font-weight="500">
+    <text x="28" y="146" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="1">OVERVIEW</text>
+    <rect x="18" y="154" width="204" height="34" rx="10" fill="#ecfdf5"/>
+    <text x="34" y="176" fill="#047857" font-weight="600">📊  Dashboard</text>
+
+    <text x="28" y="212" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="1">KEUANGAN</text>
+    <text x="34" y="238" fill="#475569">↔  Transaksi</text>
+    <text x="34" y="266" fill="#475569">👛  Akun</text>
+    <text x="34" y="294" fill="#475569">🐷  Budget</text>
+    <text x="34" y="322" fill="#475569">🧾  Tagihan</text>
+    <text x="34" y="350" fill="#475569">⬆  Import</text>
+
+    <text x="28" y="384" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="1">PERENCANAAN</text>
+    <text x="34" y="410" fill="#475569">🎯  Goals</text>
+    <text x="34" y="438" fill="#475569">📈  Investasi</text>
+    <text x="34" y="466" fill="#475569">🔥  FIRE Planner</text>
+    <text x="34" y="494" fill="#475569">📄  Laporan</text>
+
+    <text x="28" y="528" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="1">SISTEM</text>
+    <text x="34" y="554" fill="#475569">🤖  AI Agents</text>
+    <text x="34" y="582" fill="#475569">🔄  Bank Sync</text>
+    <text x="34" y="610" fill="#475569">⚙  Pengaturan</text>
+  </g>
+
+  <!-- user chip -->
+  <rect x="18" y="742" width="204" height="48" rx="12" fill="#f8fafc"/>
+  <circle cx="42" cy="766" r="15" fill="#d1fae5"/>
+  <text x="42" y="770" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">NA</text>
+  <text x="66" y="762" font-size="12" font-weight="600" fill="#0f172a">Nugraha</text>
+  <text x="66" y="778" font-size="10" fill="#94a3b8">Trial (12 hari)</text>
+
+  <!-- ============ MAIN ============ -->
+  <rect x="240" y="45" width="999" height="766" fill="#f8fafc"/>
+
+  <!-- header -->
+  <text x="272" y="88" font-size="24" font-weight="800" fill="#0f172a">Dashboard</text>
+  <text x="272" y="110" font-size="13" fill="#64748b">Ringkasan keuangan — Juli 2025</text>
+
+  <!-- stat tiles -->
+  <g>
+    <!-- Net Worth -->
+    <rect x="272" y="130" width="228" height="96" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="288" y="146" width="30" height="30" rx="9" fill="#ecfdf5"/>
+    <text x="303" y="166" text-anchor="middle" font-size="14">👛</text>
+    <text x="288" y="200" font-size="11" font-weight="600" fill="#94a3b8">NET WORTH</text>
+    <text x="288" y="220" font-size="20" font-weight="800" fill="#0f172a">Rp 247,85 jt</text>
+
+    <!-- Savings Rate -->
+    <rect x="516" y="130" width="228" height="96" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="532" y="146" width="30" height="30" rx="9" fill="#eff6ff"/>
+    <text x="547" y="166" text-anchor="middle" font-size="14">📈</text>
+    <text x="532" y="200" font-size="11" font-weight="600" fill="#94a3b8">SAVINGS RATE</text>
+    <text x="532" y="220" font-size="20" font-weight="800" fill="#0f172a">31,7%</text>
+    <text x="690" y="220" font-size="10" fill="#94a3b8">Bulan ini</text>
+
+    <!-- Safe to Spend -->
+    <rect x="760" y="130" width="228" height="96" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="776" y="146" width="30" height="30" rx="9" fill="#fffbeb"/>
+    <text x="791" y="166" text-anchor="middle" font-size="14">🐷</text>
+    <text x="776" y="200" font-size="11" font-weight="600" fill="#94a3b8">SAFE TO SPEND</text>
+    <text x="776" y="220" font-size="20" font-weight="800" fill="#0f172a">Rp 3,20 jt</text>
+
+    <!-- FIRE -->
+    <rect x="1004" y="130" width="211" height="96" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="1020" y="146" width="30" height="30" rx="9" fill="#f5f3ff"/>
+    <text x="1035" y="166" text-anchor="middle" font-size="14">🔥</text>
+    <text x="1020" y="200" font-size="11" font-weight="600" fill="#94a3b8">FIRE</text>
+    <text x="1020" y="220" font-size="20" font-weight="800" fill="#0f172a">18,4%</text>
+    <text x="1120" y="220" font-size="10" fill="#94a3b8">~2039</text>
+  </g>
+
+  <!-- Cash Flow card -->
+  <rect x="272" y="242" width="943" height="128" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="292" y="272" font-size="14" font-weight="700" fill="#0f172a">Cash Flow Bulan Ini</text>
+  <g>
+    <rect x="292" y="288" width="295" height="64" rx="12" fill="#f0fdf4"/>
+    <text x="308" y="314" font-size="12" fill="#16a34a">↗  Pemasukan</text>
+    <text x="308" y="338" font-size="18" font-weight="800" fill="#15803d">Rp 18.500.000</text>
+
+    <rect x="603" y="288" width="295" height="64" rx="12" fill="#fef2f2"/>
+    <text x="619" y="314" font-size="12" fill="#dc2626">↘  Pengeluaran</text>
+    <text x="619" y="338" font-size="18" font-weight="800" fill="#b91c1c">Rp 12.640.000</text>
+
+    <rect x="914" y="288" width="285" height="64" rx="12" fill="#f8fafc"/>
+    <text x="930" y="314" font-size="12" fill="#64748b">—  Net Savings</text>
+    <text x="930" y="338" font-size="18" font-weight="800" fill="#0f172a">Rp 5.860.000</text>
+  </g>
+
+  <!-- FIRE Progress card -->
+  <rect x="272" y="386" width="300" height="242" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="292" y="416" font-size="14" font-weight="700" fill="#0f172a">FIRE Progress</text>
+  <rect x="292" y="432" width="260" height="10" rx="5" fill="#ede9fe"/>
+  <rect x="292" y="432" width="48" height="10" rx="5" fill="url(#violet)"/>
+  <text x="292" y="466" font-size="12" fill="#94a3b8">Rp 247,85 jt</text>
+  <text x="552" y="466" text-anchor="end" font-size="12" font-weight="600" fill="#475569">Rp 1,34 M</text>
+  <rect x="292" y="482" width="260" height="72" rx="12" fill="#f5f3ff"/>
+  <text x="308" y="508" font-size="11" fill="#7c3aed">Monte Carlo Success Rate</text>
+  <text x="308" y="540" font-size="28" font-weight="800" fill="#6d28d9">74%</text>
+  <text x="292" y="586" font-size="11" fill="#94a3b8">1.000 simulasi · backtest 30 thn ·</text>
+  <text x="292" y="604" font-size="11" fill="#94a3b8">5 stress test scenario</text>
+
+  <!-- Recent transactions -->
+  <rect x="588" y="386" width="627" height="242" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="608" y="416" font-size="14" font-weight="700" fill="#0f172a">Transaksi Terbaru</text>
+  <g font-size="13">
+    <!-- row 1 -->
+    <rect x="608" y="432" width="34" height="34" rx="10" fill="#ecfdf5"/>
+    <text x="625" y="455" text-anchor="middle" font-size="15">💰</text>
+    <text x="652" y="450" font-weight="600" fill="#0f172a">Gaji Juli</text>
+    <text x="652" y="466" font-size="11" fill="#94a3b8">BCA · 1 Jul</text>
+    <text x="1195" y="457" text-anchor="end" font-weight="700" fill="#16a34a">+Rp 18.500.000</text>
+    <line x1="608" y1="480" x2="1195" y2="480" stroke="#f1f5f9"/>
+    <!-- row 2 -->
+    <rect x="608" y="490" width="34" height="34" rx="10" fill="#f8fafc"/>
+    <text x="625" y="513" text-anchor="middle" font-size="15">🏠</text>
+    <text x="652" y="508" font-weight="600" fill="#0f172a">Sewa Kos</text>
+    <text x="652" y="524" font-size="11" fill="#94a3b8">BCA · 2 Jul</text>
+    <text x="1195" y="515" text-anchor="end" font-weight="700" fill="#1e293b">−Rp 3.500.000</text>
+    <line x1="608" y1="538" x2="1195" y2="538" stroke="#f1f5f9"/>
+    <!-- row 3 -->
+    <rect x="608" y="548" width="34" height="34" rx="10" fill="#f8fafc"/>
+    <text x="625" y="571" text-anchor="middle" font-size="15">📈</text>
+    <text x="652" y="566" font-weight="600" fill="#0f172a">Bibit — Reksa Dana</text>
+    <text x="652" y="582" font-size="11" fill="#94a3b8">Bank Jago · 3 Jul</text>
+    <text x="1195" y="573" text-anchor="end" font-weight="700" fill="#1e293b">−Rp 2.000.000</text>
+    <line x1="608" y1="596" x2="1195" y2="596" stroke="#f1f5f9"/>
+    <!-- row 4 -->
+    <rect x="608" y="606" width="34" height="34" rx="10" fill="#f8fafc"/>
+    <text x="625" y="629" text-anchor="middle" font-size="15">🍔</text>
+    <text x="652" y="624" font-weight="600" fill="#0f172a">Kopi Kenangan</text>
+    <text x="652" y="640" font-size="11" fill="#94a3b8">GoPay · 4 Jul</text>
+    <text x="1195" y="631" text-anchor="end" font-weight="700" fill="#1e293b">−Rp 32.000</text>
+  </g>
+
+  <!-- Insights -->
+  <rect x="272" y="644" width="943" height="140" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="292" y="674" font-size="14" font-weight="700" fill="#0f172a">Insights Keuangan</text>
+  <text x="292" y="692" font-size="10" fill="#94a3b8">Deteksi anomali berbasis aturan — membandingkan pengeluaran bulan ini dengan rata-rata 3 bulan terakhir.</text>
+  <rect x="292" y="704" width="903" height="30" rx="10" fill="#fffbeb"/>
+  <text x="308" y="723" font-size="12" fill="#b45309">⚠  Pengeluaran Makan &amp; Minum naik 38% dibanding bulan lalu (Rp 2.480.000 vs Rp 1.800.000)</text>
+  <rect x="292" y="742" width="903" height="30" rx="10" fill="#fffbeb"/>
+  <text x="308" y="761" font-size="12" fill="#b45309">⚠  Transaksi besar: Bibit — Reksa Dana — Rp 2.000.000</text>
+</svg>

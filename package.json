@@ -1,0 +1,39 @@
+{
+  "name": "finfreedom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Indonesia-native personal finance operating system — budgeting, FIRE planning (Monte Carlo), investments, and a first-class MCP server for AI agents.",
+  "license": "MIT",
+  "author": "Nugraha Labib <nugrahalabib@gmail.com>",
+  "homepage": "https://github.com/nugrahalabib/FinFreedom#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nugrahalabib/FinFreedom.git"
+  },
+  "keywords": [
+    "personal-finance",
+    "fire",
+    "budgeting",
+    "monte-carlo",
+    "indonesia",
+    "mcp",
+    "model-context-protocol",
+    "nextjs",
+    "prisma",
+    "typescript"
+  ],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "db:generate": "npm run db:generate --workspace=packages/database",
+    "db:push": "npm run db:push --workspace=packages/database",
+    "db:seed": "npm run db:seed --workspace=packages/database",
+    "mcp:dev": "npm run dev --workspace=packages/mcp-server",
+    "lint": "npm run lint --workspace=apps/web",
+    "test:api": "npx tsx scripts/api-audit.ts"
+  }
+}

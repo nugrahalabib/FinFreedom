@@ -1,0 +1,174 @@
+openapi: 3.1.0
+info:
+  title: FinFreedom API
+  version: 1.0.0
+  description: Personal finance API for FinFreedom (Indonesia)
+servers:
+  - url: /api/v1
+security:
+  - bearerAuth: []
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    Account:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        type: { type: string, enum: [CASH, BANK, EWALLET, CREDIT_CARD, LOAN, INVESTMENT, ASSET, LIABILITY] }
+        balance: { type: number }
+        currency: { type: string, default: IDR }
+        institution: { type: string }
+        isArchived: { type: boolean }
+    Transaction:
+      type: object
+      properties:
+        id: { type: string }
+        amount: { type: number }
+        type: { type: string, enum: [INCOME, EXPENSE, TRANSFER] }
+        date: { type: string, format: date }
+        payee: { type: string }
+        categoryId: { type: string }
+        accountId: { type: string }
+        notes: { type: string }
+        status: { type: string, enum: [PENDING, CLEARED] }
+    Budget:
+      type: object
+      properties:
+        year: { type: integer }
+        month: { type: integer }
+        method: { type: string, enum: [ZERO_BASED, ENVELOPE, FLEX, PERCENTAGE, AI_ADAPTIVE] }
+        categories:
+          type: array
+          items:
+            type: object
+            properties:
+              categoryId: { type: string }
+              allocated: { type: number }
+              spent: { type: number }
+              rollover: { type: boolean }
+    Goal:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        type: { type: string, enum: [SAVINGS, DEBT, FIRE] }
+        targetAmount: { type: number }
+        currentAmount: { type: number }
+        targetDate: { type: string, format: date }
+    FirePlan:
+      type: object
+      properties:
+        targetNetWorth: { type: number }
+        withdrawalRate: { type: number }
+        retirementAge: { type: integer }
+        monthlyExpenses: { type: number }
+        savingsRate: { type: number }
+paths:
+  /dashboard/summary:
+    get:
+      summary: Dashboard summary
+      responses:
+        '200':
+          description: OK
+  /accounts:
+    get:
+      summary: List accounts
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create account
+      responses:
+        '201':
+          description: Created
+  /transactions:
+    get:
+      summary: List transactions
+      parameters:
+        - name: from
+          in: query
+          schema: { type: string, format: date }
+        - name: to
+          in: query
+          schema: { type: string, format: date }
+        - name: accountId
+          in: query
+          schema: { type: string }
+        - name: categoryId
+          in: query
+          schema: { type: string }
+        - name: search
+          in: query
+          schema: { type: string }
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create transaction
+      responses:
+        '201':
+          description: Created
+  /transactions/import/csv:
+    post:
+      summary: Import CSV transactions
+      responses:
+        '200':
+          description: Import result
+  /budget:
+    get:
+      summary: Get budget for month
+      parameters:
+        - name: year
+          in: query
+          required: true
+          schema: { type: integer }
+        - name: month
+          in: query
+          required: true
+          schema: { type: integer }
+      responses:
+        '200':
+          description: OK
+  /goals:
+    get:
+      summary: List goals
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create goal
+      responses:
+        '201':
+          description: Created
+  /fire/plan:
+    get:
+      summary: Get FIRE plan
+      responses:
+        '200':
+          description: OK
+    put:
+      summary: Update FIRE plan
+      responses:
+        '200':
+          description: OK
+  /fire/monte-carlo:
+    post:
+      summary: Run Monte Carlo simulation
+      responses:
+        '200':
+          description: Simulation results
+  /agents/tokens:
+    get:
+      summary: List agent tokens
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create agent token
+      responses:
+        '201':
+          description: Created
