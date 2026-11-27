@@ -352,3 +352,10 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 <sub>Made by [Nugraha Labib Mujaddid](https://github.com/nugrahalabib) · [nugrahalabib.com](https://nugrahalabib.com) · [nugrahalabib@gmail.com](mailto:nugrahalabib@gmail.com)</sub>
+
+## Related
+
+- [Buff Your Money](https://github.com/nugrahalabib/agentbuff-bym-showcase)
+- [AI Co-Founder](https://github.com/nugrahalabib/AgentBuff-Co-Founder)
+- [AgentBuff](https://github.com/nugrahalabib/agentbuff-showcase)
+- [All my work on GitHub](https://github.com/nugrahalabib)
